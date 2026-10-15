@@ -10629,7 +10629,7 @@
 		(uuid "2f3b9b93-c37c-42b3-b9bd-405f61c81b4e")
 	)
 	(junction
-		(at 151.13 269.24)
+		(at 149.86 269.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36fb78b1-2423-4da4-9a03-09a473913639")
@@ -10653,7 +10653,7 @@
 		(uuid "38b0c202-9f0a-4f0e-add4-37adadd27b17")
 	)
 	(junction
-		(at 151.13 264.16)
+		(at 149.86 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "390d2ece-8739-435b-88fd-70b9d19c95bd")
@@ -10707,12 +10707,6 @@
 		(uuid "410abd7c-d244-4db8-9f49-bb8787bc7708")
 	)
 	(junction
-		(at 151.13 241.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "43e93808-be13-430b-9d0f-186f6f14c7c7")
-	)
-	(junction
 		(at 261.62 199.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10753,6 +10747,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56f69d9f-65a9-4167-bdbe-e8ac89ca574b")
+	)
+	(junction
+		(at 151.13 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "583c832e-e209-4f9d-9898-4329d75d9b12")
 	)
 	(junction
 		(at 50.8 86.36)
@@ -12896,16 +12896,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 269.24) (xy 152.4 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d052f34-826b-42b2-b124-c9ec27f65ccc")
-	)
-	(wire
-		(pts
 			(xy 151.13 236.22) (xy 152.4 236.22)
 		)
 		(stroke
@@ -13176,6 +13166,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 241.3) (xy 152.4 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80851e3d-b4d6-47de-a925-3455e47b576b")
+	)
+	(wire
+		(pts
 			(xy 142.24 133.35) (xy 142.24 134.62)
 		)
 		(stroke
@@ -13376,6 +13376,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 210.82) (xy 38.1 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d818e81-78b6-4922-b11a-1f759b3d1e98")
+	)
+	(wire
+		(pts
 			(xy 196.85 294.64) (xy 200.66 294.64)
 		)
 		(stroke
@@ -13383,16 +13393,6 @@
 			(type default)
 		)
 		(uuid "8e074444-9b70-4d3f-b4f7-d9b94f2e54f4")
-	)
-	(wire
-		(pts
-			(xy 151.13 264.16) (xy 152.4 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e1b28ce-faf0-4311-9c71-894b81803071")
 	)
 	(wire
 		(pts
@@ -13686,7 +13686,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 269.24) (xy 151.13 269.24)
+			(xy 121.92 269.24) (xy 152.4 269.24)
 		)
 		(stroke
 			(width 0)
@@ -14346,16 +14346,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 264.16) (xy 151.13 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb6d1d19-2947-4a5c-a8bb-5d6de643647c")
-	)
-	(wire
-		(pts
 			(xy 71.12 36.83) (xy 72.39 36.83)
 		)
 		(stroke
@@ -14436,6 +14426,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 210.82) (xy 31.75 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a72cdd-d60a-4644-849a-23d1571f3339")
+	)
+	(wire
+		(pts
 			(xy 156.21 39.37) (xy 179.07 39.37)
 		)
 		(stroke
@@ -14483,6 +14483,16 @@
 			(type default)
 		)
 		(uuid "d7f2920d-cd27-4503-a1c6-ef2acb167bc2")
+	)
+	(wire
+		(pts
+			(xy 149.86 264.16) (xy 152.4 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8239ab7-74ff-401b-8f79-9e847d261166")
 	)
 	(wire
 		(pts
@@ -14783,16 +14793,6 @@
 			(type default)
 		)
 		(uuid "eb686f9e-cf77-4967-85af-d720aab541e2")
-	)
-	(wire
-		(pts
-			(xy 151.13 241.3) (xy 152.4 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb790563-b96e-45b2-a495-afd5f77413c2")
 	)
 	(wire
 		(pts
@@ -17800,7 +17800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29c9822e-350a-49d9-a36c-685c0e3797eb")
-		(property "Reference" "C11"
+		(property "Reference" "C101"
 			(at 34.036 213.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17862,7 +17862,7 @@
 		(instances
 			(project "launch_controller"
 				(path "/7cc37e6c-c69b-4b8b-8dcb-1d0063c93433"
-					(reference "C11")
+					(reference "C101")
 					(unit 1)
 				)
 			)
@@ -28767,7 +28767,7 @@
 	(symbol
 		(lib_name "C_Small_4")
 		(lib_id "Device:C_Small")
-		(at 151.13 266.7 0)
+		(at 149.86 266.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28777,7 +28777,7 @@
 		(dnp no)
 		(uuid "ce028769-26e4-4c71-b63d-02d856524415")
 		(property "Reference" "C49"
-			(at 153.416 266.7 0)
+			(at 152.146 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28788,7 +28788,7 @@
 			)
 		)
 		(property "Value" "0.1μF"
-			(at 140.97 267.208 0)
+			(at 139.7 267.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28799,7 +28799,7 @@
 			)
 		)
 		(property "Footprint" "SOT-25_SMV_TOS"
-			(at 151.13 266.7 0)
+			(at 149.86 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28810,7 +28810,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 266.7 0)
+			(at 149.86 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28821,7 +28821,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 151.13 276.86 0)
+			(at 149.86 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
