@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -716,7 +719,7 @@
         "uuid": "7cc37e6c-c69b-4b8b-8dcb-1d0063c93433"
       }
     ],
-    "used_designators": "#FLG3,#FLG5,#PWR12,#PWR18-19,#PWR22,#PWR30,#PWR36-37,#PWR47-57,#PWR60-61,#PWR64,#PWR66,#PWR69-105,C20,C28-29,C40-53,D1-3,D6-9,D11-15,J1,J3-6,R7-8,R11,R18,R21-47,SW4,SW7-14,T2,U3-14",
+    "used_designators": "#FLG3,#FLG5,#PWR2-4,#PWR6-7,#PWR11-13,#PWR18-19,#PWR21-22,#PWR30,#PWR36-40,#PWR47-57,#PWR60-61,#PWR64,#PWR66,#PWR69-105,#PWR107,C3-8,C20,C28-29,C40-53,D1-3,D6-9,D11-15,IC2,J1,J3-6,R2-4,R7-8,R11,R18-47,SW4,SW7-14,T2,U3-14",
     "variants": []
   },
   "sheets": [
